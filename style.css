@@ -5,12 +5,12 @@
 }
 
 :root {
-  --clr-forest:  #1a3a2a;
-  --clr-canopy:  #2d6a4f;
+  --clr-forest:  #4a1010;
+  --clr-canopy:  #b22222;
   --clr-amber:   #e9a13a;
-  --clr-ivory:   #f7f3ec;
-  --clr-slate:   #3d4a42;
-  --clr-muted:   #6b7c72;
+  --clr-ivory:   #fdf4f4;
+  --clr-slate:   #4a2f2f;
+  --clr-muted:   #8a5f5f;
   --clr-white:   #ffffff;
   --ff-display:  'Georgia', 'Times New Roman', serif;
   --ff-body:     system-ui, -apple-system, 'Segoe UI', sans-serif;
@@ -46,7 +46,7 @@ body {
 
 .hero {
   background:
-    linear-gradient(to bottom, rgba(10,28,18,0.72) 0%, rgba(26,58,42,0.88) 100%),
+    linear-gradient(to bottom, rgba(64,10,10,0.72) 0%, rgba(95,18,18,0.88) 100%),
     url('https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=1280&q=80')
     center/cover no-repeat;
   min-height: 52vh;
