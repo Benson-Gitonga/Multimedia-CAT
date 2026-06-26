@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Save Our Wildlife — A conservation campaign to protect endangered species." />
+  <title>Save Our Wildlife</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero__inner">
+      <span class="eyebrow">Conservation Matters</span>
+      <h1 class="heading">Save Our Wildlife</h1>
+      <p class="tagline">Every species lost is a story the earth can never tell again.</p>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="video-section" aria-labelledby="video-label">
+      <h2 id="video-label" class="sr-only">Wildlife Documentary Video</h2>
+
+      <div class="video-wrapper" id="videoWrapper">
+        <video
+          id="wildlifeVideo"
+          class="video"
+          controls
+          aria-label="Wildlife conservation documentary footage"
+          poster="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=1280&q=80"
+        >
+          <source src="wildlife.mp4" type="video/mp4" />
+          <p>Your browser does not support HTML5 video.
+            <a href="wildlife.mp4">Download the video</a>.
+          </p>
+        </video>
+      </div>
+
+      <div class="controls">
+        <button
+          id="toggleBtn"
+          class="btn"
+          aria-pressed="false"
+          aria-controls="wildlifeVideo"
+        >
+          ▶ Play Video
+        </button>
+      </div>
+
+      <div class="description">
+        <h2 class="description__title">Why It Matters</h2>
+        <p class="description__text">
+          Wildlife populations have declined by over <strong>69%</strong> since 1970.
+          Habitat loss, poaching, and climate change are pushing thousands of species
+          toward extinction. This film documents the tireless work of rangers and
+          scientists on the front lines — and shows how each of us can make a difference.
+          Together, we can turn the tide.
+        </p>
+        <ul class="stats" role="list">
+          <li class="stats__item">
+            <span class="stats__num">1M+</span>
+            <span class="stats__label">Species threatened</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__num">69%</span>
+            <span class="stats__label">Population decline since 1970</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__num">3×</span>
+            <span class="stats__label">Faster extinction rate vs natural</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Save Our Wildlife Conservation Initiative. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
